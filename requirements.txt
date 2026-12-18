@@ -1,0 +1,3 @@
+pillow
+imagequant
+mcp>=2,<3
